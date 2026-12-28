@@ -60,6 +60,6 @@ Plugin archives ถูก mirror ไว้ที่ `plugins/<id>/<id>.zip` แ�
 
 ## Credits & License
 
-Based on **Codex for Android** by [Yhoanes](https://github.com/Yhoanes/codex-android). Original license, NOTICE, and attribution are retained in `LICENSE` and `NOTICE` as required. Modified edition maintained by **SpectreWareZ**. แอปนี้แจกฟรีสำหรับใช้งานตามเงื่อนไขใน `LICENSE` — ไม่ได้มีไว้เพื่อขาย.
+Based on **Codex for Android** by [Yhoanes](https://github.com/Yhoanes/codex-android). Original license, NOTICE, and attribution are retained in `LICENSE` and `NOTICE` as required. Modified edition maintained by **SpectreWareZ**. แอปนี้แจกฟรีสำหรับใช้งานตามเงื่อนไขใน `LICENSE`.
 
 Build ถูกสร้างและเซ็นอัตโนมัติโดย GitHub Actions จาก source repository `SpectreWareZ/codex-android` — repo นี้ไม่มี source code
